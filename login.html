@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+    <div class="sign">
+        <form>
+        <div class="up">
+            <h1>Sign in</h1>
+        </div>
+        <div class="one">
+            <input type="text" id="Username" placeholder="Name" /><br /><br />
+        </div>
+        <div class="two">
+            <input type="email" id="name" placeholder="Email" /><br /><br />
+        </div>
+        <div class="three">
+            <input type="password" id="email" placeholder="Password" /><br />
+        </div>
+        <br />
+    </form>
+    <button class="opp">Sign In</button> <br /><br />
+    <div class="back">
+        <button id="backBtn">Back</button>
+        <script>
+        document
+            .getElementById("backBtn")
+            .addEventListener("click", function () {
+                window.location.href = "http://127.0.0.1:5501/index.html";
+            });
+        </script>
+        </div>
+    </div>
+</body>
+</html>

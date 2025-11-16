@@ -1,0 +1,76 @@
+
+body{
+    background-image: url(./login.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    }
+.sign{
+  
+    background-repeat: no-repeat;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 0px 1px 1px 1px rgb(103, 99, 99);
+    /* flex-direction: column;  */
+    width: 300px;
+}
+h1{
+    text-align: center;
+}
+.one{
+    animation: header .5s ease-out;
+}
+.two{
+    animation: header 1s ease-out;
+}
+.three{
+    animation: header 1.5s ease-out;
+}
+.up{
+    animation: footer 1.5s ease-out;
+}
+input{
+    width: 90%;
+    padding: 10px 10px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 20px;
+}
+button{
+    width: 97%;
+    padding: 10px 50px 10px;
+    margin-right: 50px;
+    border: 1px solid rgb(0, 4, 86);
+    border-radius: 5px;
+    color: aliceblue;
+    background-color: rgb(4, 4, 82);
+    cursor: pointer;
+    border-radius: 20px;
+    animation: header 2s ease-in-out;
+}
+button:hover{
+    background-color: rgb(152, 128, 64);
+}
+
+.back{
+    animation: footer 1.5s ease-out;
+}
+
+@keyframes header {
+    0%{
+        /* transform: translate(-1000%); */
+        transform: translatex(1000%);
+    }
+}
+
+@keyframes footer {
+    0%{
+        /* transform: translate(-1000%); */
+        transform: translatey(-1000%);
+    }
+}
